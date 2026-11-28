@@ -19,6 +19,7 @@
 | [Flappy Bird (Unity)](https://github.com/MetinKizil/Flappy-Bird) | Klasik oyunun object pooling kullanan 2D klonu | Unity 6, C# |
 | [Akıllı Enerji Sistemi](https://github.com/MetinKizil/AkilliEnerjiSistemi) | Enerji tüketimini anlık izleyen ve uyarı üreten ekip projesi (proje lideri ve sistem altyapısı) | Java, Spring Boot, InfluxDB, MQTT, Grafana, Docker |
 | [AlgoMacera](https://github.com/MetinKizil/AlgoMacera) | Sürükle-bırak etkileşimli, oyunlaştırılmış web tabanlı öğrenme platformu araştırması | Eğitim teknolojileri |
+| [Haber Ajanı](https://github.com/MetinKizil/Haber-Ajani-public) | Yapay zeka haberlerini Gemini ile Türkçe özetleyip e-posta olarak gönderen ajan | Python, Gemini API, GitHub Actions |
 
 ## 🎓 Nesne Tabanlı Programlama (YMH 219)
 
