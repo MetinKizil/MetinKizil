@@ -1,45 +1,42 @@
-# Merhaba, ben Muhammed Metin Kızıl 👋
+<h1><img src="assets/konsol.svg" width="100%" alt="Muhammed Metin Kızıl, oyun geliştirici" /></h1>
 
-**Fırat Üniversitesi Yazılım Mühendisliği** öğrencisiyim. İlgi alanım **oyun geliştirme**; bunun yanında C# ile masaüstü uygulamaları ve Java ile backend projeleri geliştiriyorum.
+Merhaba! Fırat Üniversitesi'nde yazılım mühendisliği okuyorum ve oyun geliştiriyorum. Unity'nin yanında C# ile masaüstü uygulamaları, Java ile backend projeleri yapıyorum.
 
-## 🛠️ Kullandığım Teknolojiler
+<img src="assets/oyuncu.svg" width="100%" alt="Oyuncu kartı: sınıf, seviye, katkı, repo ve seri bilgileri" />
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
+<img src="assets/bolum.svg" width="100%" alt="Katkı grafiğimden üretilen platform bölümü" />
 
-## 🚀 Öne Çıkan Projeler
+<sub>Bu bölüm katkı grafiğimden her gün yeniden üretiliyor. Her sütun bir hafta, her blok katkı yaptığım bir gün; altınlar en yoğun haftalarda. Her 50 katkı bir seviye.</sub>
 
-| Proje | Açıklama | Teknolojiler |
-|---|---|---|
-| **Kahvehane Simülasyonu** (kaynak kodu şimdilik özel) | İzbe bir kıraathaneyi yeniden ayağa kaldırdığın hikâyeli işletme oyunu: çay servisi, itibar, geliştirmeler, mahallede mülk alımı ve polis / mafya riski | Unity 6, C# |
-| [Flappy Bird (Unity)](https://github.com/MetinKizil/Flappy-Bird) | Klasik oyunun object pooling kullanan 2D klonu | Unity 6, C# |
-| [Akıllı Enerji Sistemi](https://github.com/MetinKizil/AkilliEnerjiSistemi) | Enerji tüketimini anlık izleyen ve uyarı üreten ekip projesi (proje lideri ve sistem altyapısı) | Java, Spring Boot, InfluxDB, MQTT, Grafana, Docker |
-| [AlgoMacera](https://github.com/MetinKizil/AlgoMacera) | Sürükle-bırak etkileşimli, oyunlaştırılmış web tabanlı öğrenme platformu araştırması | Eğitim teknolojileri |
-| [Haber Ajanı](https://github.com/MetinKizil/Haber-Ajani-public) | Yapay zeka haberlerini Gemini ile Türkçe özetleyip e-posta olarak gönderen ajan | Python, Gemini API, GitHub Actions |
+<img src="assets/envanter.svg" width="100%" alt="Envanter: C#, Unity, Java, Spring Boot, Docker, InfluxDB, Python, OpenCV" />
 
-## 🎓 Nesne Tabanlı Programlama (YMH 219)
+## Ana görev: Kahvehane Simülasyonu
 
-C# / .NET 8 ve Windows Forms ile geliştirdiğim ders projeleri:
+<img src="assets/kahvehane.svg" width="100%" alt="Kahvehane Simülasyonu oyunundan esinlenen piksel sahne" />
 
-| Proje | Neler yapıyor? |
+İzbe bir kıraathaneyi yeniden ayağa kaldırdığın hikâyeli işletme oyunu. Unity 6 ve C# ile geliştiriyorum, kaynak kodu şimdilik özel.
+
+## Kartuşunu seç
+
+<p align="center">
+  <a href="https://github.com/MetinKizil/Flappy-Bird"><img src="assets/kartus-flappy-unity.svg" width="32%" alt="Flappy Bird: object pooling kullanan 2D klon. Unity 6, C#" /></a>
+  <a href="https://github.com/MetinKizil/YMH219-FlappyBird"><img src="assets/kartus-flappy-winforms.svg" width="32%" alt="Flappy GDI+: oyun motoru olmadan, Windows Forms ile yazılmış Flappy Bird. C#" /></a>
+  <a href="https://github.com/MetinKizil/YMH219-ChatApp"><img src="assets/kartus-sohbet.svg" width="32%" alt="Sohbet: TCP üzerinden çok istemcili sohbet. C#" /></a>
+  <a href="https://github.com/MetinKizil/AkilliEnerjiSistemi"><img src="assets/kartus-akilli-enerji.svg" width="32%" alt="Akıllı Enerji Sistemi: enerji tüketimini anlık izleyen ekip projesi. Java, Spring Boot" /></a>
+  <a href="https://github.com/MetinKizil/Haber-Ajani-public"><img src="assets/kartus-haber-ajani.svg" width="32%" alt="Haber Ajanı: yapay zekâ haberlerini Türkçe özetleyip e-postayla gönderir. Python, Gemini" /></a>
+  <a href="https://github.com/MetinKizil/AlgoMacera"><img src="assets/kartus-algomacera.svg" width="32%" alt="AlgoMacera: oyunlaştırılmış web tabanlı öğrenme platformu araştırması" /></a>
+</p>
+
+## Yan görevler
+
+| Görev | Ne yapıyor? |
 |---|---|
-| [Flappy Bird](https://github.com/MetinKizil/YMH219-FlappyBird) | GDI+ çizimi, seviye sistemi, kod ile üretilen ses efektleri |
-| [Chat Uygulaması](https://github.com/MetinKizil/YMH219-ChatApp) | TCP üzerinden çok istemcili sohbet |
-| [Yüz Algılama ve Tanıma](https://github.com/MetinKizil/YMH219-FaceRecognition) | OpenCV ile yüz algılama ve LBPH ile tanıma |
-| [Konuşma Uygulaması](https://github.com/MetinKizil/YMH219-SpeechApp) | Türkçe metin okuma ve internetsiz konuşma tanıma |
-| [Not Defteri](https://github.com/MetinKizil/YMH219-NotepadApp) | JSON ile kalıcı not saklama, arama ve kategoriler |
-| [Key Event Logger](https://github.com/MetinKizil/YMH219-KeyEventLogger) | Klavye olaylarını yalnızca kendi penceresinde izleyen eğitsel uygulama |
+| [Yüz Algılama ve Tanıma](https://github.com/MetinKizil/YMH219-FaceRecognition) | OpenCV ile yüz algılıyor, LBPH ile tanıyor |
+| [Görüntü Sınıflandırma](https://github.com/MetinKizil/YMH219-ImageClassifier) | ML.NET ile papatya, gül ve ayçiçeğini ayırt ediyor |
+| [Konuşma Uygulaması](https://github.com/MetinKizil/YMH219-SpeechApp) | Türkçe metin okuyor, internetsiz konuşma tanıyor |
+| [Çeviri](https://github.com/MetinKizil/YMH219-Translator) | Metni bir web servisi üzerinden başka dile çeviriyor |
+| [Not Defteri](https://github.com/MetinKizil/YMH219-NotepadApp) | Notları JSON ile saklıyor; arama ve kategori var |
+| [Key Event Logger](https://github.com/MetinKizil/YMH219-KeyEventLogger) | Klavye olaylarını yalnızca kendi penceresinde izliyor |
+| [Algoritma çözümleri (video)](https://youtu.be/ftjo9FmEfGo) | Java ile asal sayı, palindrom, faktöriyel ve sayı tahmin oyunu |
 
-## 📺 Algoritma ve Java Çözümleri
-
-Vize ödevi kapsamında hazırladığım [çözüm videosunda](https://youtu.be/ftjo9FmEfGo) şu sorular var:
-
-1. Asal sayı bulma
-2. Palindrom kelime kontrolü
-3. Dizideki en büyük / en küçük sayı
-4. Faktöriyel hesaplama
-5. Sayı tahmin oyunu
+<img src="assets/devam.svg" width="100%" alt="Devam? Ziyaretin için teşekkürler." />
