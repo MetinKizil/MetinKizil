@@ -214,12 +214,27 @@ def art_flappy(l, c, pal):
     return Layer("flap").sprite(BIRD_A, 39, 20, pal)
 
 
-def art_window(l, c, pal):
-    l.rect(0, 0, 84, 46, c[1]).box(10, 4, 64, 39, c[0], c[3]).rect(11, 5, 62, 7, c[0])
-    for x in (66, 61, 56):
-        l.rect(x, 7, 3, 3, c[2])
-    l.rect(11, 37, 62, 5, c[2]).text("12", 62, 15, c[0], align="c").box(57, 26, 9, 12, c[0], c[2])
-    return Layer("flap").sprite(BIRD_B, 20, 18, pal, 2)
+def art_farm(l, c, pal):
+    l.rect(0, 0, 84, 46, c[3]).rect(0, 39, 84, 7, c[2]).rect(0, 39, 84, 1, c[0])
+    # 6x6 parsel haritası: kuru parseller toprak renginde
+    l.box(4, 3, 39, 39, c[0], c[0])
+    dry = {(1, 1), (2, 1), (4, 3), (1, 4)}
+    for x in range(6):
+        for y in range(6):
+            l.rect(6 + x * 6, 5 + y * 6, 5, 5, c[2] if (x, y) in dry else c[1])
+            if (x, y) not in dry:
+                l.rect(8 + x * 6, 7 + y * 6, 1, 1, c[3])
+    # Zeytin ağacı
+    l.rect(62, 26, 4, 14, c[0]).line(60, 24, 63, 29, c[0], 2).line(68, 24, 65, 29, c[0], 2).rect(60, 38, 8, 2, c[0])
+    for r, f in ((1, c[0]), (0, c[1])):
+        for x, y, d in ((57, 19, 6), (70, 19, 6), (64, 13, 8)):
+            l.disc(x, y, d + r, f)
+    for x, y in ((55, 18), (60, 12), (66, 9), (65, 17), (71, 20), (58, 23), (70, 14)):
+        l.rect(x, y, 2, 3, c[0])
+    for x, y in ((62, 8), (68, 13), (54, 15), (73, 17)):
+        l.rect(x, y, 2, 1, c[3])
+    # Sulama için seçilen parsel
+    return Layer("blink").box(29, 22, 7, 7, c[3]).rect(32, 24, 1, 1, c[3]).rect(31, 25, 3, 2, c[3])
 
 
 def art_energy(l, c, pal):
@@ -272,7 +287,7 @@ def art_chat(l, c, pal):
 
 CARTS = [
     ("flappy-unity", "FLAPPY BIRD", "UNITY 6 / C#", art_flappy, ["#14233a", "#3f6f8f", "#8ec06a", "#dff0f2"]),
-    ("flappy-winforms", "FLAPPY GDI+", "WINFORMS / C#", art_window, ["#231a3a", "#6b5aa8", "#e8b04a", "#f2ecd8"]),
+    ("akilli-tarim", "AKILLI TARIM", "GEMINI / C#", art_farm, ["#22301a", "#55762c", "#d9a24a", "#eef0d0"]),
     ("sohbet", "SOHBET", "TCP / C#", art_chat, ["#0f2d33", "#2d7f80", "#8fd0a8", "#ecf7e4"]),
     ("akilli-enerji", "AKILLI ENERJİ", "JAVA / SPRING", art_energy, ["#15202e", "#35597a", "#f0a63a", "#ffe9a8"]),
     ("haber-ajani", "HABER AJANI", "PYTHON / AI", art_news, ["#2e1522", "#a34a5e", "#e8a58c", "#fbeede"]),
